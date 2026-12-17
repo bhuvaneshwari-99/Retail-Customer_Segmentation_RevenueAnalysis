@@ -1,4 +1,4 @@
-# Customer Behaviour Analysis
+# Retail Customer Segmentation & Revenue Analysis
  
 **Problem:** Who are our customers, what drives their spend, and where should a retailer focus marketing, discounts and subscriptions?
 **Method:** Python (cleaning, EDA), PostgreSQL (10 business queries), Power BI dashboard, Gamma presentation.
